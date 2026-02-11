@@ -1,0 +1,188 @@
+/* .young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+
+/* .outfit-<uniquifier> {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    font-size: 16px;
+}
+section{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 45%; 
+    height: 100%;
+    padding: 20px;
+    margin: 40px;
+    padding: 25px;
+    line-height: 1.3;
+    border-radius: 10px;
+}
+
+.image{
+    width: 100%;
+    height: 240px;
+    border-radius: 10px;
+}
+
+h2{
+    font-family: "Young Serif", serif;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.simple{
+    font-size: 14px;
+    font-family: "Young Serif", serif;
+    line-height: 1.4;
+}
+
+.prepare{
+    background-color: hsl(330, 100%, 96%);
+    padding: 15px;
+    line-height: 1.5;
+    font-size: 14px;
+    border-radius: 5px;
+    font-family: "Young Serif", serif;
+}
+
+.prepare h4{
+    color:hsl(332, 51%, 34%);
+    font-size: 15px;
+}
+.prepare ul{
+    padding-left: 20px;
+    font-family: "Young Serif", serif;
+    font-size: 14px;
+}
+
+.indie h3{
+    line-height: 1.5;
+    font-size: 20px;
+    color: hsl(14, 45%, 36%);
+}
+.indie ul{
+    padding-left: 15px;
+    font-size: 14.5px;
+    line-height: 1.5;
+}
+
+.instruct h3{
+    color: hsl(14, 45%, 36%);
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+.instruct ol{
+    padding-left: 17px;
+    font-size: 14px;
+    line-height: 1.5;
+    font-family: "Young Serif", serif;
+}
+
+.instruct{
+    line-height: 1.5;
+}
+
+li{
+    padding-left: 10px;
+    color:  hsl(24, 5%, 18%);
+}
+
+ol li::marker{
+    color: hsl(14, 45%, 36%);
+    font-weight: 800;
+}
+
+ul li::marker{
+    font-weight: 800;
+}
+
+.only1{
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+}
+
+.only2{
+    display: flex;
+    flex-direction: row;
+    gap: 135px;
+}
+
+.only3{
+    display: flex;
+    flex-direction: row;
+    gap: 125px;
+}
+
+.only4{
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+}
+
+.nut{
+    color: hsl(14, 45%, 36%);
+    line-height: 1.5;
+    font-size: 20px;
+    padding-bottom: 5px;
+}
+
+.rec{
+    font-family: "Young Serif", serif;
+    font-size: 14px;
+    padding-bottom: 10px;
+}
+
+.tag{
+    padding-left: 20px;
+    line-height: 1.8;
+    font-family: "Young Serif", serif;
+    font-size: 15px;
+}
+
+.tags{
+    color: hsl(14, 45%, 36%);
+    font-weight: 800;
+    font-family: "Young Serif", serif;
+    font-size: 15px;
+}
+
+@media(max-width: 600px){
+    section{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%; 
+    height: 100%;
+    padding: 20px;
+    margin: 40px;
+    padding: 25px;
+    line-height: 1.3;
+    border-radius: 10px;
+}
+}
